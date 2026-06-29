@@ -44,7 +44,7 @@ The source code of:
 - [VsCodium](https://github.com/VSCodium/vscodium)
 - [GIMP](https://www.gimp.org/source/)
 - [VLC](https://github.com/videolan/vlc)
-- [InkScape](https://gitlab.com/inkscape/inkscape)
+- [Inkscape](https://gitlab.com/inkscape/inkscape)
 - [FFmpeg](https://git.ffmpeg.org/ffmpeg.git)
 - [Kubernetes](https://github.com/kubernetes/kubernetes)
 - [Docker](https://github.com/moby/moby)
@@ -53,7 +53,7 @@ The source code of:
 - [Krita](https://github.com/KDE/krita)
 - Almost all the programming languages
 
-And even many machine learning models like [Meta LLAMA 2](https://ai.meta.com/llama) and OpenAi's general-purpose speech recognition model [Whisper](https://github.com/openai/whisper) are open source. Also, there are some open source [games](https://en.wikipedia.org/wiki/List_of_open-source_video_games) like [Doom](https://github.com/id-Software/DOOM). All of these are open source projects. You can see their source code, learn from them, modify them, and even contribute to them. You can also use them in your own projects. This is the power of open source.
+And even many machine learning models like [Meta LLAMA 2](https://ai.meta.com/llama) and OpenAI's general-purpose speech recognition model [Whisper](https://github.com/openai/whisper) are open source. Also, there are some open source [games](https://en.wikipedia.org/wiki/List_of_open-source_video_games) like [Doom](https://github.com/id-Software/DOOM). All of these are open source projects. You can see their source code, learn from them, modify them, and even contribute to them. You can also use them in your own projects. This is the power of open source.
 
 ### Main philosophy of Open Source
 
